@@ -23,7 +23,7 @@
   }
 }
 
-html { font-size: 62.5%; background: var(--bg); }
+html { font-size: 75%; background: var(--bg); }   /* was 62.5% — everything in rem scales up 1.2x */
 body {
   margin: 0;
   font: 16px "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -77,7 +77,7 @@ a { color: var(--accent); font-weight: var(--thin); }
 p { line-height: 1.7; font-weight: var(--thin); margin: 0 0 20px; letter-spacing: 0.4px; font-size: 1.6rem; }
 ul li { line-height: 2.4rem; font-weight: var(--thin); }
 
-.wrapper { max-width: 680px; width: 90%; margin: 0 auto; }
+.wrapper { max-width: 860px; width: 90%; margin: 0 auto; }
 @media (max-width: 600px) { .wrapper { width: auto; margin: 0 20px; } }
 
 /* ---------- Home header ---------- */
@@ -136,11 +136,13 @@ ul li { line-height: 2.4rem; font-weight: var(--thin); }
   text-decoration: none; transition: color .4s ease-in-out;
 }
 .nav-home a:hover, .nav a:hover { color: var(--text); }
-.nav { position: absolute; top: 0; right: 0; padding: 0 13px; }
-.nav a { display: inline-block; font-size: 1.4rem; padding: 20px 10px; text-decoration: none; }
+.nav { text-align: center; padding: 34px 0 0; }
+.nav a { display: inline-block; font-size: 1.8rem; font-weight: 500; color: #9a7646; padding: 6px 16px; text-decoration: none; }
+.nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (prefers-color-scheme: dark) { .nav a { color: #e3c07a; } }
 
 /* ---------- Inner pages ---------- */
-.page { margin-top: 125px; }
+.page { margin-top: 56px; }
 @media (max-width: 780px) { .page { margin-top: 90px; } }
 .page > h1 { text-align: center; margin-bottom: 6rem; }
 .page p { text-align: center; }

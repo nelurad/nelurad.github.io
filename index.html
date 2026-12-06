@@ -47,14 +47,42 @@
   }
   </script>
   <link rel="icon" type="image/png" href="sun-icon-36037.png" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
 <style>
-  .social-links a.nazar svg{width:27px;height:27px;transition:transform .35s ease}
-  .social-links a.nazar:hover svg,.social-links a.nazar:focus-visible svg{transform:scale(1.2)}
-  @media (prefers-reduced-motion: reduce){.social-links a.nazar svg{transition:none}}
+  .social-links a.nazar svg{width:27px;height:27px}
+  :root{--handfill:#fdf3e7}
+  @media (prefers-color-scheme: dark){:root{--handfill:#3a3530}}
+  /* bigger, wider layout */
+  .wrapper{max-width:1080px;width:92%}
+  .home{margin-top:64px}
+  .selfie{width:150px;height:150px;margin-bottom:20px}
+  .header-home .title{font-size:4rem;margin:0 0 10px}
+  .tagline .phd{font-size:1.6rem}
+  .tagline .lab{font-size:1.45rem}
+  .social-links a{width:50px;height:50px}
+  .social-links svg,.social-links .img-icon{width:26px;height:26px}
+  .jump{margin:26px 0 0;text-align:center}
+  .jump a{display:inline-block;font-size:1.7rem;padding:6px 16px;text-decoration:none;font-weight:500;color:#9a7646}
+  .jump a:hover{text-decoration:underline;text-underline-offset:4px}
+  .sec{margin:56px 0 70px}
+  .sec h2{font-family:'Patrick Hand',cursive;font-weight:400;font-size:2.6rem;letter-spacing:.4px;color:var(--accent);margin:0 0 14px;text-transform:lowercase}
+  .lede{font-size:1.75rem;line-height:1.7;color:var(--heading);margin:0 0 26px}
+  .panel{background:rgba(255,255,255,.66);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .q{padding:24px 28px;margin:0 0 22px;border-left:4px solid var(--accent)}
+  .q .qk{font-family:'Patrick Hand',cursive;font-size:2.2rem;color:var(--accent);letter-spacing:.4px}
+  .q p{font-size:1.55rem;margin:0;line-height:1.7;color:var(--heading)}
+  .senses{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .sense{padding:24px 24px 26px}
+  .fig{background-color:rgba(255,255,255,.88);background-image:linear-gradient(rgba(90,110,150,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(90,110,150,.08) 1px,transparent 1px);background-size:16px 16px;border-radius:12px;height:170px;display:flex;align-items:center;justify-content:center;margin:0 0 18px}
+  .fig svg{width:230px;height:138px;overflow:visible}
+  .sense h3{font-size:1.9rem;margin:0 0 8px;font-weight:600;letter-spacing:-.2px}
+  .sense p{font-size:1.45rem;line-height:1.65;margin:0}
+  @media (prefers-color-scheme: dark){.panel{background:rgba(30,30,36,.66)}.fig{background:rgba(255,255,255,.06)}.jump a{color:#e3c07a}}
+  @media (max-width:780px){.home{margin-top:40px}.senses{grid-template-columns:1fr}.lede{font-size:1.75rem}.q p,.sense p{font-size:1.6rem}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="sketch"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></svg>
 <div class="wrapper">
   <div class="home">
     <header class="header-home animated">
@@ -81,16 +109,43 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.2" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="12" cy="12" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="12" r="3.4" fill="currentColor"/></svg></a>
       </div>
     </header>
-
-    <nav class="nav-home animated">
-      <ul>
-      
-        <li><a href="about.html">about</a></li>
-          <li><a href="teaching.html">teaching</a></li>
-        <!-- <li><a href="cv.pdf">CV</a></li> -->
-      </ul>
+    <nav class="jump animated">
+      <a href="#research">research</a><a href="teaching.html">teaching</a><a href="about.html">about</a>
     </nav>
   </div>
+
+  <section class="sec" id="research">
+    <h2>research</h2>
+    <p class="lede">I am a cognitive and information scientist studying perception and how it maps onto meaning. I combine psychophysics, behavioral experiments, and computational modeling to quantify temporal, pitch, speech, and cross-modal perception in humans, and I test whether machine models of speech, vision, and language reproduce the same representations.</p>
+
+    <div class="panel q">
+      
+      <p>Convergent associations across modalities (the same words for a contour seen, a shape felt, and a sound heard) could reflect a shared, amodal representation, or they could reflect lexical constraints on what people can report. I separate the two by comparing verbal measures (free association, naming) with nonverbal ones (discrimination thresholds, similarity judgments, cross-modal matching), and by treating text-only language models as a baseline for how much the distribution of words alone can explain.</p>
+    </div>
+
+    <div class="senses">
+      <div class="panel sense">
+        <div class="fig"><svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="var(--heading)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#sketch)"><path d="M20.0 48.0 L21.7 44.9 L23.3 41.8 L25.0 39.0 L26.7 36.4 L28.3 34.2 L30.0 32.4 L31.7 31.1 L33.3 30.3 L35.0 30.0 L36.7 30.3 L38.3 31.1 L40.0 32.4 L41.7 34.2 L43.3 36.4 L45.0 39.0 L46.7 41.8 L48.3 44.9 L50.0 48.0 L51.7 51.1 L53.3 54.2 L55.0 57.0 L56.7 59.6 L58.3 61.8 L60.0 63.6 L61.7 64.9 L63.3 65.7 L65.0 66.0 L66.7 65.7 L68.3 64.9 L70.0 63.6 L71.7 61.8 L73.3 59.6 L75.0 57.0 L76.7 54.2 L78.3 51.1 L80.0 48.0 L81.7 44.9 L83.3 41.8 L85.0 39.0 L86.7 36.4 L88.3 34.2 L90.0 32.4 L91.7 31.1 L93.3 30.3 L95.0 30.0 L96.7 30.3 L98.3 31.1 L100.0 32.4 L101.7 34.2 L103.3 36.4 L105.0 39.0 L106.7 41.8 L108.3 44.9 L110.0 48.0 L111.7 51.1 L113.3 54.2 L115.0 57.0 L116.7 59.6 L118.3 61.8 L120.0 63.6 L121.7 64.9 L123.3 65.7 L125.0 66.0 L126.7 65.7 L128.3 64.9 L130.0 63.6 L131.7 61.8 L133.3 59.6 L135.0 57.0 L136.7 54.2 L138.3 51.1 L140.0 48.0 L141.7 44.9 L143.3 41.8 L145.0 39.0 L146.7 36.4 L148.3 34.2 L150.0 32.4 L151.7 31.1 L153.3 30.3 L155.0 30.0 L156.7 30.3 L158.3 31.1 L160.0 32.4 L161.7 34.2 L163.3 36.4 L165.0 39.0 L166.7 41.8 L168.3 44.9 L170.0 48.0" /><path d="M20.0 48.0 L21.7 44.4 L23.3 40.9 L25.0 37.7 L26.7 35.0 L28.3 32.7 L30.0 31.1 L31.7 30.2 L33.3 30.0 L35.0 30.6 L36.7 31.8 L38.3 33.7 L40.0 36.2 L41.7 39.2 L43.3 42.6 L45.0 46.1 L46.7 49.8 L48.3 53.3 L50.0 56.7 L51.7 59.7 L53.3 62.2 L55.0 64.1 L56.7 65.4 L58.3 66.0 L60.0 65.8 L61.7 64.9 L63.3 63.3 L65.0 61.1 L66.7 58.4 L68.3 55.2 L70.0 51.7 L71.7 48.1 L73.3 44.5 L75.0 41.0 L76.7 37.8 L78.3 35.1 L80.0 32.8 L81.7 31.2 L83.3 30.2 L85.0 30.0 L86.7 30.5 L88.3 31.8 L90.0 33.7 L91.7 36.1 L93.3 39.1 L95.0 42.4 L96.7 46.0 L98.3 49.6 L100.0 53.2 L101.7 56.6 L103.3 59.6 L105.0 62.1 L106.7 64.1 L108.3 65.4 L110.0 66.0 L111.7 65.8 L113.3 65.0 L115.0 63.4 L116.7 61.2 L118.3 58.5 L120.0 55.3 L121.7 51.9 L123.3 48.3 L125.0 44.6 L126.7 41.1 L128.3 37.9 L130.0 35.1 L131.7 32.9 L133.3 31.2 L135.0 30.3 L136.7 30.0 L138.3 30.5 L140.0 31.7 L141.7 33.6 L143.3 36.0 L145.0 39.0 L146.7 42.3 L148.3 45.9 L150.0 49.5 L151.7 53.1 L153.3 56.5 L155.0 59.5 L156.7 62.0 L158.3 64.0 L160.0 65.3 L161.7 66.0 L163.3 65.8 L165.0 65.0 L166.7 63.5 L168.3 61.3 L170.0 58.6" stroke="var(--accent)" stroke-dasharray="5 4"/><path d="M20 92 H180" /><path d="M20 88 V96" /><path d="M40 88 V96" /><path d="M60 88 V96" /><path d="M80 88 V96" /><path d="M100 88 V96" /><path d="M120 88 V96" /><path d="M140 88 V96" /><path d="M160 88 V96" /><path d="M180 88 V96" /><path d="M60 100 V104 H100 V100" stroke="var(--accent)"/><text x="80" y="120" font-family="Patrick Hand, cursive" font-size="17" fill="var(--accent)" text-anchor="middle" stroke="none">Δt</text><text x="186" y="40" font-family="Patrick Hand, cursive" font-size="17" fill="var(--accent)" text-anchor="start" stroke="none">Δf</text></g></svg></div>
+        <h3>Pitch and temporal perception</h3>
+        <p>Discrimination of microtonal pitch differences below the semitone using online auditory psychophysics, and the temporal structure of speech, such as pause duration before a punchline.</p>
+      </div>
+      <div class="panel sense">
+        <div class="fig"><svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="var(--heading)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#sketch)"><path d="M14 58 L17.5 55 L21.0 60.4 L24.5 52 L28.0 62.8 L31.5 44 L35.0 69.2 L38.5 50 L42.0 64.4 L45.5 36 L49.0 75.6 L52.5 46 L56.0 67.6 L59.5 32 L63.0 78.8 L66.5 48 L70.0 66.0 L73.5 40 L77.0 72.4 L80.5 52 L84.0 62.8 L87.5 46 L91.0 67.6 L94.5 54 L98.0 61.2 L101.5 50 L105.0 64.4 L108.5 55 L112.0 60.4 L118 58" /><path d="M124 48 q6 10 0 20" /><path d="M132 45 q6 13 0 26" /><path d="M140 42 q6 16 0 32" /><path d="M150 40 C150 18 184 16 186 40 C187 54 172 57 171 68 C170 80 158 82 154 74" /><path d="M160 40 C160 30 175 29 176 41 C176 48 168 49 167 56" /><text x="66" y="104" font-family="Patrick Hand, cursive" font-size="17" fill="var(--accent)" text-anchor="middle" stroke="none">/ˈki.ki/</text></g></svg></div>
+        <h3>Speech perception</h3>
+        <p>How listeners and automatic speech recognition systems perceive and transcribe spontaneously invented words, and how phonetic form shapes the meanings people assign to them.</p>
+      </div>
+      <div class="panel sense">
+        <div class="fig"><svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="var(--heading)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#sketch)"><path d="M12 60 C28 36 66 36 82 60 C66 84 28 84 12 60Z" /><circle cx="47" cy="60" r="11"/><circle cx="47" cy="60" r="3.5" fill="var(--heading)"/><g transform="translate(132 26) scale(1.15)"><path d="M8 70 C4 60 2 50 4 44 C6 39 12 40 13 45 L15 52 L15 18 C15 13 22 13 22 18 L22 42 L23 12 C23 7 30 7 30 12 L30 42 L31 15 C31 10 38 10 38 15 L38 44 L39 25 C39 20 46 20 46 25 L45 52 C44 64 38 74 27 74 C18 74 11 74 8 70Z" /></g><path d="M106.0 29.0 L108.1 35.2 L114.6 35.2 L109.3 39.1 L111.3 45.3 L106.0 41.5 L100.7 45.3 L102.7 39.1 L97.4 35.2 L103.9 35.2Z" stroke="var(--accent)"/><path d="M96 84 C92 74 104 68 110 74 C118 70 122 82 114 88 C108 94 98 92 96 84Z" stroke="var(--accent)"/><text x="106" y="66" font-family="Patrick Hand, cursive" font-size="26" fill="var(--accent)" text-anchor="middle" stroke="none">≈</text></g></svg></div>
+        <h3>Cross-modal perception</h3>
+        <p>Sharp–round correspondences across vision, touch (3D-printed stimuli explored by hand), and American Sign Language handshapes, and how color and contour shift the meanings attached to novel forms.</p>
+      </div>
+      <div class="panel sense">
+        <div class="fig"><svg viewBox="0 0 200 120" aria-hidden="true"><g fill="none" stroke="var(--heading)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#sketch)"><g transform="translate(10 22)"><path d="M30 70 C10 70 2 54 10 44 C2 34 10 18 24 20 C28 6 50 4 56 16 C66 8 84 14 82 30 C94 36 92 56 80 60 C80 72 62 76 54 68 C46 76 34 76 30 70Z" /><path d="M42 18 C46 30 38 36 44 46 C50 56 42 62 46 70" /><path d="M20 34 C28 32 32 40 28 46" /><path d="M66 30 C60 36 68 44 62 50" /></g><g transform="translate(146 30)"><path d="M0 0 H52 V52 H0 Z" /><path d="M14 14 H38 V38 H14 Z" stroke="var(--accent)"/><path d="M10 -8 V0 M10 52 V60 M-8 10 H0 M52 10 H60" /><path d="M26 -8 V0 M26 52 V60 M-8 26 H0 M52 26 H60" /><path d="M42 -8 V0 M42 52 V60 M-8 42 H0 M52 42 H60" /></g><text x="122" y="64" font-family="Patrick Hand, cursive" font-size="24" fill="var(--accent)" text-anchor="middle" stroke="none">≈ ?</text></g></svg></div>
+        <h3>Humans and machines</h3>
+        <p>Evaluating language, speech, and vision models as cognitive models: their utility versus plausibility, pragmatic inference (focus particles, scalar implicature), semantic indeterminacy, and the reliability of human–AI teams.</p>
+      </div>
+    </div>
+  </section>
 
   <footer class="footer-main">
     Nelu D. Radpour &copy; <span id="yr">2026</span>
