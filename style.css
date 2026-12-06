@@ -137,7 +137,7 @@ ul li { line-height: 2.4rem; font-weight: var(--thin); }
 }
 .nav-home a:hover, .nav a:hover { color: var(--text); }
 .nav { text-align: center; padding: 34px 0 0; }
-.nav a { display: inline-block; font-size: 1.8rem; font-weight: 500; color: #9a7646; padding: 6px 16px; text-decoration: none; }
+.nav a { display: inline-block; font-size: 1.5rem; font-weight: 500; color: #9a7646; padding: 6px 16px; text-decoration: none; text-transform: uppercase; letter-spacing: 1.5px; }
 .nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
 @media (prefers-color-scheme: dark) { .nav a { color: #e3c07a; } }
 
