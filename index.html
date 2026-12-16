@@ -55,7 +55,7 @@
   .wrapper{max-width:1080px;width:92%}
   .home{min-height:calc(100vh - 190px);display:flex;align-items:center;justify-content:center}
   .card{position:relative;isolation:isolate;display:flex;align-items:center;gap:56px;text-align:left;padding:100px 100px 100px 135px;width:min(1080px,100%);box-sizing:border-box}
-  .cloud{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible;filter:drop-shadow(0 10px 28px rgba(60,60,110,.13))}
+  .cloud{position:absolute;inset:-50px -80px -50px -90px;width:calc(100% + 170px);height:calc(100% + 100px);z-index:-1;overflow:visible;filter:drop-shadow(0 10px 28px rgba(60,60,110,.13))}
   .cloud .puffs{fill:#fff;opacity:.74}
   .card > *:not(.cloud){position:relative}
   .card .selfie{width:250px;height:250px;border-radius:50%;object-fit:cover;margin:0;display:block;flex:none}
@@ -80,6 +80,7 @@
     .card{flex-direction:column;text-align:center;padding:70px 40px;gap:24px}
     .card .title,.card .tagline,.card .tagline p,.jump{text-align:center}
     .text-links{text-align:center;line-height:2}
+    .cloud{inset:-30px -12px;width:calc(100% + 24px);height:calc(100% + 60px)}
     .card .title{font-size:3.6rem}
     .jump a{margin:0 12px}
   }
