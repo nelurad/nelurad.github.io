@@ -78,7 +78,14 @@
     .card .title,.card .tagline,.card .tagline p{text-align:center}
     .card .selfie{width:160px;height:160px}
     .card .title{font-size:3.6rem}
-    .text-links{text-align:center;line-height:2.1}
+    .text-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 20px;line-height:1.6}
+    .text-links span{display:none}
+  }
+  @media (max-width:400px){
+    .card .title{font-size:3.1rem;letter-spacing:-.8px}
+    .tagline .phd{font-size:1.6rem}
+    .tagline .lab{font-size:1.45rem}
+    .text-links{font-size:1.45rem;gap:6px 16px}
   }
 </style>
 </head>
