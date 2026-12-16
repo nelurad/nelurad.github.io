@@ -49,37 +49,37 @@
   <link rel="icon" type="image/png" href="sun-icon-36037.png" />
   <link rel="stylesheet" href="style.css?v=3" />
 <style>
-  .social-links a.nazar svg{width:27px;height:27px}
   :root{--handfill:#fdf3e7}
   @media (prefers-color-scheme: dark){:root{--handfill:#3a3530}}
   /* homepage: side-by-side card over the pixel sky */
   .wrapper{max-width:1080px;width:92%}
   .home{min-height:calc(100vh - 190px);display:flex;align-items:center;justify-content:center}
-  .card{display:flex;align-items:center;gap:60px;text-align:left;padding:54px 66px;
-        background:rgba(255,255,255,.62);border:1px solid var(--line);border-radius:22px;
-        backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 40px rgba(60,60,110,.10)}
+  .card{position:relative;isolation:isolate;display:flex;align-items:center;gap:56px;text-align:left;padding:100px 100px 100px 135px;width:min(1080px,100%);box-sizing:border-box}
+  .cloud{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible;filter:drop-shadow(0 10px 28px rgba(60,60,110,.13))}
+  .cloud .puffs{fill:#fff;opacity:.74}
+  .card > *:not(.cloud){position:relative}
   .card .selfie{width:250px;height:250px;border-radius:50%;object-fit:cover;margin:0;display:block;flex:none}
-  .card .id{min-width:0}
+  .card .id{min-width:0;flex:1}
   .card .title{font-size:5.2rem;margin:0 0 6px;text-align:left}
   .hand{font-family:'Patrick Hand',cursive;font-size:2.5rem;color:var(--accent);letter-spacing:.4px;margin:0 0 16px}
   .card .tagline{margin:0 0 22px;text-align:left}
   .card .tagline p{text-align:left}
   .tagline .phd{font-size:1.85rem}
   .tagline .lab{font-size:1.65rem}
-  .card .social-links{justify-content:flex-start;text-align:left;margin:0 0 0 -12px}
-  .social-links a{width:46px;height:46px}
-  .social-links svg,.social-links .img-icon{width:25px;height:25px}
-  .social-links a.nazar svg{width:27px;height:27px}
+  .text-links{font-size:1.65rem;margin:0 0 4px}
+  .text-links a{color:var(--accent);text-decoration:none;white-space:nowrap}
+  .text-links a:hover{text-decoration:underline;text-underline-offset:3px}
+  .text-links span{color:var(--muted);margin:0 10px;opacity:.6}
   .jump{margin:14px 0 0;padding-top:14px;border-top:1px dashed var(--line);text-align:left}
   .jump a{display:inline-block;font-family:'Patrick Hand',cursive;font-size:2.3rem;margin-right:28px;text-decoration:none;color:var(--accent);letter-spacing:.5px}
   .jump a::before{content:"\2192\00a0";opacity:.55}
   .jump a:hover{text-decoration:underline;text-underline-offset:4px}
-  @media (prefers-color-scheme: dark){.card{background:rgba(28,28,34,.66);box-shadow:none}}
+  @media (prefers-color-scheme: dark){.cloud .puffs{fill:#1c1c22;opacity:.8}.cloud{filter:none}}
   @media (max-width:760px){
     .home{min-height:0;margin-top:30px}
-    .card{flex-direction:column;text-align:center;padding:32px 24px;gap:24px}
+    .card{flex-direction:column;text-align:center;padding:70px 40px;gap:24px}
     .card .title,.card .tagline,.card .tagline p,.jump{text-align:center}
-    .card .social-links{justify-content:center;margin:0}
+    .text-links{text-align:center;line-height:2}
     .card .title{font-size:3.6rem}
     .jump a{margin:0 12px}
   }
@@ -89,6 +89,7 @@
 <div class="wrapper">
   <div class="home">
     <header class="header-home card animated">
+      <svg class="cloud" viewBox="-60 -60 1120 720" preserveAspectRatio="none" aria-hidden="true"><g class="puffs"><ellipse cx="500" cy="340" rx="440" ry="200"/><circle cx="190" cy="270" r="150"/><circle cx="350" cy="170" r="165"/><circle cx="555" cy="130" r="170"/><circle cx="755" cy="200" r="155"/><circle cx="895" cy="320" r="125"/><circle cx="120" cy="420" r="120"/><circle cx="290" cy="480" r="125"/><circle cx="510" cy="505" r="125"/><circle cx="725" cy="480" r="130"/><circle cx="905" cy="430" r="100"/></g></svg>
       <a href="about.html"><img class="selfie" src="IMG_8999.png" alt="Nelu D. Radpour" /></a>
       <div class="id">
                <h1 class="title"><span class="say-name" tabindex="0">Nelu<button type="button" class="say-pop" aria-label="Play pronunciation of Nelu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>how to say it</button></span> Radpour</h1>
@@ -100,17 +101,8 @@
           at <img class="fsu-logo" src="fsu.png" alt="FSU" />
         </p>
       </div>
-            <div class="social-links">
-        <a href="https://scholar.google.com/citations?hl=en&user=B5xj-8IAAAAJ" title="Google Scholar" aria-label="Google Scholar">
-          <img class="img-icon" src="scholar.png" alt="" /></a>
-        <a href="https://www.linkedin.com/in/radpour/" title="LinkedIn" aria-label="LinkedIn">
-          <img class="img-icon" src="linkedin.png" alt="" /></a>
-        <a href="https://github.com/nelurad" title="GitHub" aria-label="GitHub">
-                  <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
-        <a href="mailto:radpour@psy.fsu.edu" title="Email" aria-label="Email">
-          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 2v.5l-8 5-8-5V6h16zM4 18V8.85l8 5 8-5V18H4z"/></svg></a>
-        <a class="nazar" href="/visualstims/" title="VisualStims" aria-label="VisualStims: visual stimuli">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.2" fill="none" stroke="currentColor" stroke-width="2.3"/><circle cx="12" cy="12" r="6.4" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="12" r="3.4" fill="currentColor"/></svg></a>
+            <div class="text-links">
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=B5xj-8IAAAAJ">Google Scholar</a><span>|</span><a href="https://github.com/nelurad">GitHub</a><span>|</span><a href="https://www.linkedin.com/in/radpour/">LinkedIn</a><span>|</span><a href="mailto:radpour@psy.fsu.edu">Email</a><span>|</span><a href="/visualstims/">VisualStims</a>
       </div>
       <nav class="jump">
         <a href="about.html">about</a><a href="teaching.html">teaching</a>
